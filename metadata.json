@@ -1,0 +1,6 @@
+
+{
+  "name": "FortressNotes: Zero-Knowledge Secure Vault",
+  "description": "A high-security, completely independent client-side encrypted notes application using AES-GCM and PBKDF2 for total privacy.",
+  "requestFramePermissions": []
+}
